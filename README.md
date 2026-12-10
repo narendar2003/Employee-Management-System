@@ -12,28 +12,26 @@ A comprehensive application designed to simplify and automate employee record ma
 
 🛠️ Tech Stack
 
-• Backend: Java / Spring Boot (or update to Python, Node.js, C#, etc.)
-• Frontend: HTML5, CSS3, JavaScript (or React, Angular, Thymeleaf, etc.)
-• Database: MySQL (or PostgreSQL, MongoDB, H2, etc.)
-• Tools: Git, Maven / npm, Postman
+• Backend: Java, Spring Boot
+• Frontend: HTML5, CSS3, JavaScript
+• Database: MySQL
+• Tools: Git, Maven, Postman
 
 ⚙️ Installation & Setup
 
-1. Clone the repositorybash
-git clone https://github.com/your-username/employee-management-system.git
-cd employee-management-system
-Use code with caution.
+1. Download the Project
+Download the project ZIP file directly from this repository and extract it to your local machine, or clone it using Git from your IDE.
 2. Configure the Database
-	• Create a new database named employee_db in your database server.
-	• Update the database credentials in your configuration file (e.g., application.properties or .env).
-3. Run the Applicationbash
-# Example for Maven / Spring Boot
+	• Open your MySQL server and create a new database named employee_db.
+	• Open src/main/resources/application.properties and update your database username and password.
+3. Run the Application
+Open a terminal inside the project folder and run:bash
 mvn spring-boot:run
 Use code with caution.
 4. Access the App
-Open your browser and navigate to http://localhost:8080
+Open your browser and go to localhost:8080
 
-📡 API Endpoints (Optional - remove if not using a REST API)
+📡 API Endpoints
 
 
 Method	Endpoint	Description
@@ -51,4 +49,5 @@ DELETE
 
 🤝 Contributing
 
+Contributions are welcome! Feel free to fork this repository, create a feature branch, and submit a pull request.
 Contributions are welcome! Feel free to fork this repository, create a feature branch, and submit a pull request.
